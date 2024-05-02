@@ -2,5 +2,5 @@ Welcome to the Maro wiki!
 
 # Maro Design Documents
 
-[Feature List](link)
-[Schema](link)
+* [Feature List](link)
+* [Schema](link)
